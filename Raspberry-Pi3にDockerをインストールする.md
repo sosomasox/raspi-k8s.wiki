@@ -2,8 +2,8 @@
 
 
 
-
-`#!/bin/bash
+>*
+#!/bin/bash
 
 
 if [ $(whoami) != "root" ]; then
@@ -24,4 +24,5 @@ echo
 echo 'Done'
 echo 'You should reboot your Raspberry Pi.'
 
-exit 0`
+exit 0
+*
