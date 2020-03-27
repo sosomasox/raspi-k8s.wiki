@@ -20,11 +20,22 @@ Raspberry Pi 3上にDockerをインストールします。
 
 
 ## Dockerの動作検証
-リブート後、
+リブート後、再度ログインを試みます。
 
+下記のコマンドを実行し、Dockerがインストールされているか確認します。
 
 >*$ docker -v*  
 Docker version 19.03.8, build afacb8b
 
+上記の結果のように、Dockerのバージョンが表示されればインストールは成功しています。
+
+次に、Dockerの動作確認を行います。  
+下記のコマンドを実行してください。
+
 >*$docker info*
-<img src="https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster/wiki/images/docker_info.png" width=100% alt="">
+
+以下のような結果が得られれば、Dockerは正常に動作しています。
+
+<img src="https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster/wiki/images/docker_info.png" width=100% alt=""><br>
+
+\*上記の画像はRaspberry Pi 4で実行した場合の結果ですが、Dockerが正常に動作している場合はほぼ同様の内容が得られます。
