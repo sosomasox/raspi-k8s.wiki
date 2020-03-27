@@ -30,3 +30,5 @@ Docker version 19.03.8, build afacb8b
 
 >*$docker info*
 <img src="https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster/wiki/images/docker_info.png" width=100% alt="">
+
+\*上記の画像はRaspberry Pi 4で実行させた場合での動作
