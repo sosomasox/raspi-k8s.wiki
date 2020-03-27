@@ -1,4 +1,4 @@
-## Raspberry Pi 3上にDockerをインストールする
+## Dockerのインストール
 
 Raspberry Pi 3上にDockerをインストールします。  
 以下のコマンドを実行してください。
@@ -16,3 +16,13 @@ Raspberry Pi 3上にDockerをインストールします。
 メッセージに従い、リブートします。
 
 >*$ sudo reboot*
+
+
+
+## Dockerの動作検証
+リブート後、
+
+
+>*docker -v*
+
+>*docker info*
