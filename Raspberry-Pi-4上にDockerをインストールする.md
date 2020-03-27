@@ -10,7 +10,7 @@ Raspberry Pi 4上にDockerをインストールします。
 
 実行が終了すると、最後に下記のメッセージが現れます。
 
->*Done*  
+>*Done.*  
 >*You should reboot your Raspberry Pi.*
 
 メッセージに従い、リブートします。
