@@ -1,4 +1,4 @@
-## Raspberry Pi 4上にDockerをインストールする
+## Dockerのインストール
 
 Raspberry Pi 4上にDockerをインストールします。  
 以下のコマンドを実行してください。
@@ -16,3 +16,17 @@ Raspberry Pi 4上にDockerをインストールします。
 メッセージに従い、リブートします。
 
 >*$ sudo reboot*
+
+
+
+
+
+## Dockerの動作検証
+リブート後、
+
+
+>*$ docker -v*  
+Docker version 19.03.8, build afacb8b
+
+>*$docker info*
+<img src="https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster/wiki/images/docker_info.png" width=100% alt="">
