@@ -1,6 +1,4 @@
-## Raspberry PiにKubernetesをインストールする
-
-
+## Kubernetesのインストール
 
 以下のコマンドを実行してください。
 
