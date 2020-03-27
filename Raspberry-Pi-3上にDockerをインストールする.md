@@ -1,6 +1,6 @@
 ## Raspberry Pi 3上にDockerをインストールする
 
-Raspberry Pi 3上にDockerをインストールします。
+Raspberry Pi 3上にDockerをインストールします。  
 以下のコマンドを実行してください。
 
 >*$ git clone https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster.git*  
