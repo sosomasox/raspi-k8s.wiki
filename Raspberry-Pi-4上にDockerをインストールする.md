@@ -1,4 +1,4 @@
-## Raspberry Pi4上にDockerをインストールする
+## Raspberry Pi 4上にDockerをインストールする
 
 Raspberry Pi 4上にDockerをインストールします。
 以下のコマンドを実行してください。
