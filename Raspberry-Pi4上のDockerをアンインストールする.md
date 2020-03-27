@@ -1,6 +1,6 @@
-## Raspberry Pi4にDockerをアンインストールする
+## Raspberry Pi4上のDockerをアンインストールする
 
-Raspberry Pi 4にDockerをアンインストールします。
+Raspberry Pi 4上のDockerをアンインストールします。
 以下のコマンドを実行してください。
 
 >*$ git clone https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster.git*  
