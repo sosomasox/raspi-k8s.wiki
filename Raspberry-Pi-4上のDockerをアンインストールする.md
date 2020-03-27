@@ -1,4 +1,4 @@
-## Raspberry Pi4上のDockerをアンインストールする
+## Raspberry Pi 4上のDockerをアンインストールする
 
 Raspberry Pi 4上のDockerをアンインストールします。
 以下のコマンドを実行してください。
