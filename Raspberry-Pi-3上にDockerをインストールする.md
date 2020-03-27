@@ -23,6 +23,7 @@ Raspberry Pi 3上にDockerをインストールします。
 リブート後、
 
 
->*docker -v*
+>*$ docker -v*
+Docker version 19.03.8, build afacb8b
 
 >*docker info*
