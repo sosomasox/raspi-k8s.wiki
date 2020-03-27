@@ -1,4 +1,4 @@
-## Raspberry Pi3にDockerをアンインストールする
+## Raspberry Pi3上のDockerをアンインストールする
 
 Raspberry Pi 3にDockerをアンインストールします。
 以下のコマンドを実行してください。
