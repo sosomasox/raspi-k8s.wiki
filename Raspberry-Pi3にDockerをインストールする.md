@@ -7,3 +7,12 @@ Raspberry Pi 3にDockerをインストールします。
 >*$ cd Build_RasPi_Kubernetes_Cluster/scripts/docker/raspi3*  
 >*$ chmod +x ./install_docker_for_raspi3.sh*  
 >*$ sudo ./install_docker_for_raspi3.sh*
+
+実行が終了すると下記のメッセージが現れます。
+
+>*Done*  
+>*You should reboot your Raspberry Pi.*
+
+メッセージに従い、リブートします。
+
+>*$ sudo reboot*
