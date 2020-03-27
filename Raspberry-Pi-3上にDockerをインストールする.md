@@ -26,4 +26,5 @@ Raspberry Pi 3上にDockerをインストールします。
 >*$ docker -v*  
 Docker version 19.03.8, build afacb8b
 
->*docker info*
+>*$docker info*
+<img src="https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster/blob/master/images/curl.png" width=100% alt="">
