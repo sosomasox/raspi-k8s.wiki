@@ -1,8 +1,10 @@
 ## ラズパイの内蔵Wi-FiとBluetoothの機能を無効化する
 
-　Raspberry Pi 3以降のラズパイにはWi-FiモジュールとBluetoothモジュールが内蔵されており、デフォルトではそれぞれの機能は有効になっています。  
-　本クラスターでは  
-　**/boot/config.txt**に対して、下記の項目を追加してください。
+　Raspberry Pi 3以降のラズパイにはWi-FiモジュールとBluetoothモジュールが内蔵されており、デフォルトではそれぞれの機能は有効になっています。
+
+　本クラスターで、各機能は使用しませんので無効化します。
+　
+**/boot/config.txt**に対して、下記の項目を追加してください。
 
 >*dtoverlay=pi3-disable-wifi*  
 >*dtoverlay=pi3-disable-bt*
