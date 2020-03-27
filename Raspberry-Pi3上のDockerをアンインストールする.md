@@ -1,6 +1,6 @@
 ## Raspberry Pi3上のDockerをアンインストールする
 
-Raspberry Pi 3にDockerをアンインストールします。
+Raspberry Pi 3上のDockerをアンインストールします。
 以下のコマンドを実行してください。
 
 >*$ git clone https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster.git*  
