@@ -1,6 +1,6 @@
 ## Kubernetesのアンインストール
 
-Raspberry Pi 上のKubernetesをアンインストールします。
+Raspberry Pi 上のKubernetesをアンインストールします。  
 以下のコマンドを実行してください。
 
 ```
