@@ -15,7 +15,7 @@ sudo ./uninstall_docker_for_raspi4.sh
 ```
 Done.
 You should reboot your Raspberry Pi.
-'''
+```
 
 メッセージに従い、リブートします。
 
