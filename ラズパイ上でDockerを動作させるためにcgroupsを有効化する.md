@@ -1,6 +1,6 @@
-## ラズパイ上でDockerを動作させるためにcgroupを有効化する
+## ラズパイ上でDockerを動作させるためにcgroupsを有効化する
 
-ラズパイでDockerを動作させるためにはカーネルパラメータのcgroupの設定が必要です。  
+ラズパイでDockerを動作させるためにはカーネルパラメータのcgroupsの設定が必要です。  
 
 **/boot/cmdline.txt**ファイルを開き、_"**cgroup\_enable=cpuset cgroup\_enable=memory cgroup\_memory=1**"_ を反映してください。
 変更例を下記に示します。
