@@ -1,1 +1,1 @@
-## Raspberry Pi上のKubernetesをアンインストールする
+## Kubernetesのアンインストール
