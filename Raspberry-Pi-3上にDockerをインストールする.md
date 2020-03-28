@@ -50,4 +50,4 @@ docker info
 
 <img src="https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster/wiki/images/docker_info.png" width=85% alt=""><br>
 
-**\* 上記の画像はRaspberry Pi 4で実行した場合の結果ですが、Dockerが正常に動作している場合はほぼ同様の内容が得られます。**
+**\* 上記の画像はRaspberry Pi 4で実行した場合の結果ですが、Dockerが正常に動作している場合はほぼ同様の内容が得られます**
