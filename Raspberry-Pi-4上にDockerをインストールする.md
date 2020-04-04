@@ -72,3 +72,8 @@ docker info
 以下のような結果が得られれば、Dockerは正常に動作しています。
 
 <img src="https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster/wiki/images/docker_info.png" width=85% alt=""><br>
+
+
+
+## Dockerのアンインストール
+Raspberry Pi 4上にインストールされたDockerをアンインストールする場合は[**こちら**](https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster/wiki/Raspberry-Pi-4%E4%B8%8A%E3%81%AEDocker%E3%82%92%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B)を参照して下さい。
