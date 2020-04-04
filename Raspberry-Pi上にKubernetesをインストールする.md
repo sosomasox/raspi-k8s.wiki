@@ -31,3 +31,8 @@ sudo ./install_kubernetes.sh
 ```
 Done.
 ```
+
+
+
+## Kubernetesのアンインストール
+ラズパイ上にインストールされたKubernetesをアンインストールする場合は[**こちら**](https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster/wiki/Raspberry-Pi%E4%B8%8A%E3%81%AEKubernetes%E3%82%92%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B)を参照して下さい。
