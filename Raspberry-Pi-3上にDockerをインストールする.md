@@ -74,3 +74,8 @@ docker info
 <img src="https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster/wiki/images/docker_info.png" width=85% alt=""><br>
 
 **\* 上記の画像はRaspberry Pi 4で実行した場合の結果ですが、Dockerが正常に動作している場合はほぼ同様の内容が得られます**
+
+
+
+## Dockerのアンインストール
+Raspberry Pi 3上にインストールされたDockerをアンインストールする場合は[**こちら**](https://github.com/izewfktvy533zjmn/Build_RasPi_Kubernetes_Cluster/wiki/Raspberry-Pi-3%E4%B8%8A%E3%81%AEDocker%E3%82%92%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B)を参照して下さい。
