@@ -2,7 +2,7 @@
 
 ラズパイでDockerを動作させるためにはカーネルパラメータのcgroupsの設定が必要です。  
 
-**OSにraspbianを使用してる場合は/boot/cmdline.txt**、**ubuntuを使用している場合は/boot/firmware/nobtcmd.txt**ファイルを開き、_"**cgroup\_enable=cpuset cgroup\_enable=memory cgroup\_memory=1**"_ を反映してください。
+**OSにraspbianを使用してる場合は** _**/boot/cmdline.txt**_、**ubuntuを使用している場合は** _**/boot/firmware/nobtcmd.txt**_ ファイルを開き、_"**cgroup\_enable=cpuset cgroup\_enable=memory cgroup\_memory=1**"_ を反映してください。
 変更例を下記に示します。
 
 
