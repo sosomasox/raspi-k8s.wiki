@@ -1,34 +1,9 @@
-## Docker v18.06.3のインストール
-Raspberry Pi 4上にDocker v18.06.3をインストール場合、以下のコマンドを実行してください。
-
-```
-git clone https://github.com/izewfktvy533zjmn/raspi-k8s.git
-cd raspi-k8s/scripts/docker/v18.06.3/raspi4
-chmod +x ./install_docker_for_raspi4.sh
-sudo ./install_docker_for_raspi4.sh
-```
-
-実行が終了すると、最後に下記のメッセージが現れます。
-
-```
-Done.
-You should reboot your Raspberry Pi.
-```
-
-メッセージに従い、リブートします。
-
-```
-sudo reboot
-```
-
-
-
 ## Docker v19.03.8のインストール
-Raspberry Pi 4上にDocker 19.03.8をインストール場合、以下のコマンドを実行してください。
+OSに **raspbian** を使用しているRaspberry Pi 4上にDocker 19.03.8をインストール場合、以下のコマンドを実行してください。
 
 ```
 git clone https://github.com/izewfktvy533zjmn/raspi-k8s.git
-cd raspi-k8s/scripts/docker/19.03.8/raspi4
+cd raspi-k8s/scripts/docker/19.03.8/raspi4/raspbian
 chmod +x ./install_docker_for_raspi4.sh
 sudo ./install_docker_for_raspi4.sh
 ```
