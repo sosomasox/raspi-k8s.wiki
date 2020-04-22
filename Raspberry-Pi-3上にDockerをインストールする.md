@@ -1,28 +1,3 @@
-## Docker v18.06.3のインストール
-Raspberry Pi 3上にDocker v18.06.3をインストール場合、以下のコマンドを実行してください。
-
-```
-git clone https://github.com/izewfktvy533zjmn/raspi-k8s.git
-cd raspi-k8s/scripts/docker/v18.06.3/raspi3
-chmod +x ./install_docker_for_raspi3.sh
-sudo ./install_docker_for_raspi3.sh
-```
-
-実行が終了すると、最後に下記のメッセージが現れます。
-
-```
-Done.
-You should reboot your Raspberry Pi.
-```
-
-メッセージに従い、リブートします。
-
-```
-sudo reboot
-```
-
-
-
 ## Docker v19.03.8のインストール
 Raspberry Pi 3上にDocker 19.03.8をインストール場合、以下のコマンドを実行してください。
 
