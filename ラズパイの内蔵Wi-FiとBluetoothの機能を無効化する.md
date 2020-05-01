@@ -6,7 +6,7 @@ Raspberry Pi 3以降のラズパイにはWi-FiモジュールとBluetoothモジ�
 OSに **raspbian** を使用してる場合は _**/boot/config.txt**_、**ubuntu**を使用している場合は _**/boot/firmware/nobtcfg.txt**_ ファイルに対して下記の項目を追加してください。  
 
 ```
-dtoverlay=pi3-disable-wifi  
+dtoverlay=pi3-disable-wifi
 dtoverlay=pi3-disable-bt
 ```
 
